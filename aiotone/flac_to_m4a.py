@@ -106,7 +106,7 @@ def copy_metadata(flac_path: Path, m4a_path: Path) -> None:
 
     # BPM (tempo)
     if "bpm" in flac:
-        m4a["tmpo"] = [int(flac["bpm"][0])]
+        m4a["tmpo"] = [int(float(flac["bpm"][0]))]
 
     # Album art
     if flac.pictures:
